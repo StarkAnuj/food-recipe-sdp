@@ -1,0 +1,7 @@
+{
+  "name": "Culinary Lens v2- ORIGINAL1",
+  "description": "AI-powered culinary intelligence platform for ingredient detection and molecular recipe synthesis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
